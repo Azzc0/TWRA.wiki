@@ -27,3 +27,5 @@ Inputbox for import string
 "Import" Button - Will import the string in the input box and parse it. If successfull it will notify the raid.
 "Clear" Button  - Clears the input box.
 "Example" Button - Load the example data.
+
+![Options](images/Options.png)

@@ -3,8 +3,11 @@
 ## Getting Started
 * [Home](Home)
 
-## Documentation
-* [Features](Features)
+## Main Features
+- [Main View](Mainview)
+- [Options](Options)
+* [OSD](OSD)
+* [Minimap](Minimap)
 * [Spreadsheet Integration](Spreadsheet-Integration)
 
 ## Extra Features
