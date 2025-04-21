@@ -1,4 +1,4 @@
-![Minimmap](images/Minimap.png)
+![Minimmap](images/Minimap.png | width=300)
 
 # Minimap
 The minimap shows the OSD and a section menu when hovered. It also has a tooltip explaining the click functionality. Scrolling whiloe on the icon will navigate like the list presents (down to go to the next section and vice versa.)
