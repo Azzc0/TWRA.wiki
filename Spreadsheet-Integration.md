@@ -30,6 +30,7 @@ For a regular import flow. Go into the spreadsheet wait for the TWRA menu to app
 | Icon | Target | Tank | Heal | Heal  | DPS |
 | =Skull | Anub'Rekhan | MainTank | Heal1 | Healer2 | DPS1 |
 | =Cross | Scarabs | OffTank | Heal2  |  | DPS2 |
+|||||||
 
 ## Google Apps Scripts
 
