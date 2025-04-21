@@ -13,7 +13,7 @@
 ## Extra Features
 * [AutoTanks](Autotanks)
 * [AutoNavigate](AutoNavigate)
-* [Sync System](Sync-System)
+* [Sync System](Sync)
 
 ## Guides
 * [Contributing](Contributing)
