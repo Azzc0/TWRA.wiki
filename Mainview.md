@@ -1,16 +1,5 @@
-Buttons:
-- Update Tanks
-- Announce
-- Options
-
-Navigation:
-- Prev/Next buttons
-- Dropdown menu for sections
-
-Header rows
-Content rows
-
 ![Main](images/Main.png)
+
 # Buttons
 There's some buttons at the top of the main view. They are used to navigate between sections, update tanks and announce the current section.
 
